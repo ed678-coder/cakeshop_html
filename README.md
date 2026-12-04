@@ -16,7 +16,7 @@
 ## 上線前必改項目
 
 1. **換上你的正式網址（網域）**
-   將所有檔案中的 `https://www.sunlitcrumb.hk` 搜尋並替換為你的實際網域（涵蓋 `index.html`、`products.html`、`about.html` 的 `canonical`、`og:url`、`og:image`、JSON-LD，以及 `sitemap.xml` 與 `robots.txt`）。
+   將所有檔案中的 `https://cakeshophtml-one.vercel.app` 搜尋並替換為你的實際網域（涵蓋 `index.html`、`products.html`、`about.html` 的 `canonical`、`og:url`、`og:image`、JSON-LD，以及 `sitemap.xml` 與 `robots.txt`）。
 2. **補齊 WhatsApp 電話號碼**
    將 `8526542xxxx` 與 `852-6542xxxx` 替換為你的完整 WhatsApp 電話號碼。
 3. **接駁 Google Tag Manager（GTM）**

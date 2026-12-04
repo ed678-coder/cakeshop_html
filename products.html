@@ -11,7 +11,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>特色蛋糕款式及價目表｜焙日手作蛋糕工作室 Sunlit Crumb Bakery</title>
   <meta name="description" content="瀏覽焙日手作蛋糕工作室全線 6 款香港手作蛋糕，包括伯爵茶無花果戚風、宇治焙茶流心巴斯克、開心果士多啤梨千層、黑芝麻海鹽芝士及楊枝甘露戚風蛋糕，立即 WhatsApp 落單。">
-  <link rel="canonical" href="https://www.sunlitcrumb.hk/products.html">
+  <link rel="canonical" href="https://cakeshophtml-one.vercel.app/products.html">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
@@ -19,8 +19,8 @@
   <meta property="og:site_name" content="焙日手作蛋糕工作室 Sunlit Crumb Bakery">
   <meta property="og:title" content="特色蛋糕款式及價目表｜焙日手作蛋糕工作室">
   <meta property="og:description" content="戚風蛋糕、流心巴斯克芝士、20層手工千層蛋糕，HK$360 起，減糖配方即日鮮製。">
-  <meta property="og:url" content="https://www.sunlitcrumb.hk/products.html">
-  <meta property="og:image" content="https://www.sunlitcrumb.hk/images/cake-pistachio-millecrepe.jpg">
+  <meta property="og:url" content="https://cakeshophtml-one.vercel.app/products.html">
+  <meta property="og:image" content="https://cakeshophtml-one.vercel.app/images/cake-pistachio-millecrepe.jpg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,70 +31,228 @@
 
   <!-- JSON-LD 產品目錄結構化資料 -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    "name": "焙日手作蛋糕工作室 蛋糕目錄",
-    "url": "https://www.sunlitcrumb.hk/products.html",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "item": {
-          "@type": "Product",
-          "name": "伯爵茶無花果戚風蛋糕",
-          "image": "https://www.sunlitcrumb.hk/images/hero-earl-grey-fig.jpg",
-          "description": "鬆軟伯爵茶戚風蛋糕胚配輕盈紅茶香緹忌廉與新鮮無花果。",
-          "offers": { "@type": "Offer", "priceCurrency": "HKD", "price": "380", "availability": "https://schema.org/InStock" }
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Bakery",
+        "LocalBusiness"
+      ],
+      "@id": "https://cakeshophtml-one.vercel.app/#bakery",
+      "name": "焙日手作蛋糕工作室 Sunlit Crumb Bakery",
+      "alternateName": "Sunlit Crumb Bakery",
+      "legalName": "焙日手作蛋糕工作室",
+      "description": "位於香港大坑的減糖手作蛋糕小店，主打伯爵茶無花果戚風、宇治焙茶流心巴斯克及西西里開心果千層蛋糕。",
+      "url": "https://cakeshophtml-one.vercel.app/",
+      "logo": "https://cakeshophtml-one.vercel.app/images/hero-earl-grey-fig.jpg",
+      "image": [
+        "https://cakeshophtml-one.vercel.app/images/hero-earl-grey-fig.jpg",
+        "https://cakeshophtml-one.vercel.app/images/about-baker-studio.jpg"
+      ],
+      "telephone": "+852-6542xxxx",
+      "email": "hello@sunlitcrumb.hk",
+      "priceRange": "$$",
+      "inLanguage": [
+        "zh-Hant-HK",
+        "en"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/sunlitcrumb.hk/",
+        "https://wa.me/8526542xxxx"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "大坑浣紗街小巷工作室（預約自取）",
+        "addressLocality": "Tai Hang",
+        "addressRegion": "Hong Kong",
+        "addressCountry": "HK"
       },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "item": {
-          "@type": "Product",
-          "name": "宇治焙茶流心巴斯克芝士蛋糕",
-          "image": "https://www.sunlitcrumb.hk/images/cake-hojicha-basque.jpg",
-          "description": "京都焙茶忌廉芝士高溫烘焙，外焦香內半熟流心。",
-          "offers": { "@type": "Offer", "priceCurrency": "HKD", "price": "360", "availability": "https://schema.org/InStock" }
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "11:30",
+          "closes": "19:30"
         }
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "item": {
-          "@type": "Product",
-          "name": "西西里開心果士多啤梨千層蛋糕",
-          "image": "https://www.sunlitcrumb.hk/images/cake-pistachio-millecrepe.jpg",
-          "description": "20層手工班戟皮夾入香濃西西里開心果忌廉與鮮士多啤梨。",
-          "offers": { "@type": "Offer", "priceCurrency": "HKD", "price": "460", "availability": "https://schema.org/InStock" }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://cakeshophtml-one.vercel.app/products.html#catalog",
+      "name": "焙日手作蛋糕工作室 蛋糕目錄",
+      "url": "https://cakeshophtml-one.vercel.app/products.html",
+      "inLanguage": "zh-Hant-HK",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "伯爵茶無花果戚風蛋糕",
+            "description": "研磨斯里蘭卡伯爵茶葉烤成輕盈戚風，夾層加入佛手柑紅茶忌廉與多汁無花果，清新不膩。",
+            "image": "https://cakeshophtml-one.vercel.app/images/hero-earl-grey-fig.jpg",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "HKD",
+              "lowPrice": "380",
+              "highPrice": "520",
+              "offerCount": "2",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "宇治焙茶流心巴斯克",
+            "description": "嚴選京都宇治焙茶粉與法國忌廉芝士，高溫烘烤鎖住炭焙茶香，室溫回溫 20 分鐘流心效果最佳。",
+            "image": "https://cakeshophtml-one.vercel.app/images/cake-hojicha-basque.jpg",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "HKD",
+              "lowPrice": "360",
+              "highPrice": "490",
+              "offerCount": "2",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "西西里開心果士多啤梨千層",
+            "description": "20 層手煎蛋皮透薄彈牙，配上自家烘烤西西里開心果醬打發忌廉及酸甜鮮士多啤梨，誠意之選。",
+            "image": "https://cakeshophtml-one.vercel.app/images/cake-pistachio-millecrepe.jpg",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "HKD",
+              "lowPrice": "460",
+              "highPrice": "620",
+              "offerCount": "2",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "九鬼黑芝麻海鹽豆乳芝士",
+            "description": "香濃日本九鬼黑芝麻揉合低糖豆乳芝士慕絲，配搭海鹽消化餅底，芝麻控與長輩一試愛上。",
+            "image": "https://cakeshophtml-one.vercel.app/images/cake-black-sesame.jpg",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "HKD",
+              "lowPrice": "390",
+              "highPrice": "530",
+              "offerCount": "2",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Product",
+            "name": "楊枝甘露芒果柚子戚風",
+            "description": "將香港人最愛的糖水化作空氣感戚風蛋糕！原粒香甜呂宋芒、紅柚果肉配椰奶輕忌廉，清爽開胃。",
+            "image": "https://cakeshophtml-one.vercel.app/images/cake-mango-pomelo.jpg",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "AggregateOffer",
+              "priceCurrency": "HKD",
+              "lowPrice": "410",
+              "highPrice": "550",
+              "offerCount": "2",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Service",
+            "name": "客製慶祝／百日宴雙層蛋糕",
+            "description": "可自由配搭茶底（鐵觀音、玄米茶、原味雲呢拿）及鮮果夾心，並可安排低糖或無酒精版本。",
+            "url": "https://cakeshophtml-one.vercel.app/products.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "HKD",
+              "price": "420",
+              "availability": "https://schema.org/InStock",
+              "url": "https://cakeshophtml-one.vercel.app/products.html"
+            }
+          }
         }
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "item": {
-          "@type": "Product",
-          "name": "九鬼黑芝麻海鹽豆乳芝士蛋糕",
-          "image": "https://www.sunlitcrumb.hk/images/cake-black-sesame.jpg",
-          "description": "日本九鬼黑芝麻醬結合豆乳忌廉芝士與微鹹海鹽脆餅底。",
-          "offers": { "@type": "Offer", "priceCurrency": "HKD", "price": "390", "availability": "https://schema.org/InStock" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cakeshophtml-one.vercel.app/about.html#faq",
+      "url": "https://cakeshophtml-one.vercel.app/about.html",
+      "inLanguage": "zh-Hant-HK",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "需要提前幾多日預訂蛋糕？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建議提前 2 至 3 天預訂（週末及公眾假期建議提前 5 天）。若需急單，亦可先透過 WhatsApp 查詢當日能否安排。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "蛋糕可以保存幾耐？點樣保存最好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因不含防腐劑且採用鮮果及動物性鮮忌廉，請於取貨後盡快放入 0–4°C 雪櫃冷藏，並建議於 2 日內享用完畢以保持最佳口感。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支援邊幾種付款方式？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "我們接受 PayMe 及 FPS 轉數快。WhatsApp 確認蛋糕檔期後，於指定時間內完成過數並傳送截圖即完成留位。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以免費寫朱古力生日牌嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以！每個蛋糕均免費附送手寫朱古力生日牌一塊（建議中英文字數 12 字以內，字跡會更清晰好看）。"
+          }
         }
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "item": {
-          "@type": "Product",
-          "name": "夏日楊枝甘露芒果柚子戚風",
-          "image": "https://www.sunlitcrumb.hk/images/cake-mango-pomelo.jpg",
-          "description": "港式經典楊枝甘露變奏版，新鮮呂宋芒肉配紅柚果粒及椰香忌廉。",
-          "offers": { "@type": "Offer", "priceCurrency": "HKD", "price": "410", "availability": "https://schema.org/InStock" }
-        }
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
